@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Royal Salute</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/effects.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <main class="page">
+    <section class="panel">
+      <div class="stack">
+        <div class="stack" style="align-items:flex-start;">
+          <a class="back-small" data-route="oferta">← voltar</a>
+          <div class="strap">Finalize antes do contador zerar</div>
+        </div>
+        <div class="stack" style="gap:10px;">
+          <div class="countdown" data-countdown>15:00</div>
+          <div class="stock blink" data-stock>Restam apenas 12 unidades</div>
+        </div>
+        <div class="checkout-summary">
+          <div class="small-label">Resumo</div>
+          <div><strong>Royal Salute 21</strong></div>
+          <div>Preço unitário: R$ 599,99</div>
+          <div>Quantidade: <input class="input" type="number" min="1" value="1" data-qty style="max-width:120px; display:inline-block; margin-left:6px;"></div>
+          <div><strong>Total: <span data-total>R$ 599,99</span></strong></div>
+        </div>
+        <form class="form" data-checkout-form>
+          <input class="input" type="text" name="nome" placeholder="Nome completo" required>
+          <input class="input" type="email" name="email" placeholder="E-mail" required>
+          <input class="input" type="tel" name="telefone" placeholder="Telefone" required>
+          <input class="input" type="text" name="endereco" placeholder="Endereço completo" required>
+          <button class="cta-primary pulse" type="submit">Finalizar compra agora</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/countdown.js" defer></script>
+  <script src="../js/scarcity.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/checkout.js" defer></script>
+
+  <div class="modal-overlay" data-pix-modal style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.65); backdrop-filter: blur(4px); z-index:9999; align-items:center; justify-content:center; padding:16px;">
+    <div class="panel" style="max-width:480px; width:100%; position:relative;">
+      <button type="button" data-close-pix-modal style="position:absolute; top:12px; right:12px; background:transparent; border:1px solid rgba(233,237,245,0.18); color:var(--muted); padding:6px 10px; border-radius:8px; cursor:pointer;">✕</button>
+      <div class="stack" style="gap:10px;">
+        <div class="stack" style="gap:6px;">
+          <div class="small-label">Pagamento</div>
+          <h2 style="margin:0;">Copie sua chave Pix</h2>
+          <p style="margin:0; color:var(--muted);">Use a chave abaixo para concluir o pagamento. Oferta segue válida enquanto o contador não zera.</p>
+        </div>
+        <div class="pill" data-pix-code-modal style="display:inline-flex; align-items:center; gap:8px; padding:12px 14px; font-weight:700; background:rgba(209,170,99,0.16); border:1px solid rgba(209,170,99,0.4); color:var(--text);">
+          Gerando chave Pix...
+        </div>
+        <div class="cta-row" style="margin-top:4px; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-primary pulse" type="button" data-copy-pix-modal>Copiar chave Pix</button>
+          <button class="btn btn-ghost" type="button" data-close-pix-modal>Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+:root {
+  --pulse-shadow: 0 0 0 0 rgba(209, 170, 99, 0.45);
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: var(--pulse-shadow); }
+  70% { box-shadow: 0 0 0 12px rgba(209, 170, 99, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(209, 170, 99, 0); }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(6px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes blinkSoft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+@keyframes breathe {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+@keyframes tilt {
+  0% { transform: rotate(-0.4deg); }
+  50% { transform: rotate(0.4deg); }
+  100% { transform: rotate(-0.4deg); }
+}
+
+.pulse {
+  animation: glowPulse 1.8s infinite;
+}
+
+.soft-fade {
+  animation: fadeInUp 0.8s ease both;
+}
+
+.float {
+  animation: floatUp 0.8s ease both;
+}
+
+.shimmer {
+  background: linear-gradient(120deg, rgba(209, 170, 99, 0.1), rgba(209, 170, 99, 0.5), rgba(209, 170, 99, 0.1));
+  background-size: 200% 100%;
+  animation: shimmer 2.6s linear infinite;
+}
+
+.blink {
+  animation: blinkSoft 1.6s ease-in-out infinite;
+}
+
+.breathe {
+  animation: breathe 2.8s ease-in-out infinite;
+}
+
+.tilt {
+  animation: tilt 5s ease-in-out infinite;
+}

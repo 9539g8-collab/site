@@ -1,0 +1,25 @@
+@media (max-width: 1200px) {
+  .hero { padding: 48px; }
+  h1 { font-size: 40px; }
+}
+
+@media (max-width: 992px) {
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero { min-height: 70vh; }
+}
+
+@media (max-width: 768px) {
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .hero { padding: 32px; }
+  h1 { font-size: 34px; }
+  .cta-row { flex-direction: column; }
+  .btn { width: 100%; }
+  .section { padding: 22px; }
+}
+
+@media (max-width: 540px) {
+  .container { width: 94%; }
+  .hero { border-radius: 18px; }
+  .price-new { font-size: 28px; }
+  .countdown { width: 100%; justify-content: center; }
+}

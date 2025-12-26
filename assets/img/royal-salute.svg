@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 640" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2744"/>
+      <stop offset="45%" stop-color="#0d172d"/>
+      <stop offset="100%" stop-color="#0a111f"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="50%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#d1aa63" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#d1aa63" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#d1aa63" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="320" height="640" fill="#070c16"/>
+  <ellipse cx="160" cy="500" rx="110" ry="34" fill="#000" opacity="0.35"/>
+  <g filter="url(#shadow)">
+    <path d="M150 48h20c10 0 18 8 18 18v18c0 6 3 10 9 14 7 5 9 12 8 19l-10 64c-1 7 1 13 5 19 14 19 22 48 22 82 0 40-10 77-26 97-5 6-7 13-6 20l12 108c2 16-7 32-23 37-16 5-32 8-47 8s-31-3-47-8c-16-5-25-21-23-37l12-108c1-7-1-14-6-20-16-20-26-57-26-97 0-34 8-63 22-82 4-6 6-12 5-19l-10-64c-1-7 1-14 8-19 6-4 9-8 9-14V66c0-10 8-18 18-18Z" fill="url(#g1)" stroke="#d1aa63" stroke-width="4"/>
+    <path d="M190 90h-60c-4 0-7-3-7-7s3-7 7-7h60c4 0 7 3 7 7s-3 7-7 7Z" fill="#d1aa63"/>
+    <path d="M172 60h-24c-3 0-6-3-6-6s3-6 6-6h24c3 0 6 3 6 6s-3 6-6 6Z" fill="#d1aa63"/>
+  </g>
+  <path d="M94 256h132" stroke="#d1aa63" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <path d="M104 284h112" stroke="#d1aa63" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+  <path d="M116 312h88" stroke="#d1aa63" stroke-width="2" stroke-linecap="round" opacity="0.25"/>
+  <path d="M128 340h64" stroke="#d1aa63" stroke-width="2" stroke-linecap="round" opacity="0.2"/>
+  <circle cx="160" cy="230" r="92" fill="url(#g2)" opacity="0.35"/>
+  <text x="50%" y="210" text-anchor="middle" fill="#f2d48f" font-family="'Playfair Display', 'Times New Roman', serif" font-size="24" font-weight="700" letter-spacing="1.5">ROYAL</text>
+  <text x="50%" y="240" text-anchor="middle" fill="#f2d48f" font-family="'Playfair Display', 'Times New Roman', serif" font-size="24" font-weight="700" letter-spacing="1.5">SALUTE</text>
+  <text x="50%" y="272" text-anchor="middle" fill="#e8cfa0" font-family="Manrope, 'Segoe UI', sans-serif" font-size="12" letter-spacing="2">EDITION</text>
+</svg>
